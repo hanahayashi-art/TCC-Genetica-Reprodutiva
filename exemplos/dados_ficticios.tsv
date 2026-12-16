@@ -1,0 +1,4 @@
+chr	pos	ref	alt	gene	signal
+chr1	100	A	G	GENE1	ficticio
+chr2	200	C	T	GENE2	ficticio
+chr3	300	G	A	GENE3	ficticio

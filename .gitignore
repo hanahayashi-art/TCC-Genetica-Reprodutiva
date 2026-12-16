@@ -1,0 +1,19 @@
+# Ambientes e dependências
+.venv/
+venv/
+node_modules/
+
+# Saídas de dados e arquivos temporários
+results/
+output/
+*.tmp
+*.log
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Sistema
+.DS_Store
+Thumbs.db
